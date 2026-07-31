@@ -35,6 +35,7 @@
 - 同义表述归一，例如“卡顿/ANR/Crash/启动/内存/耗电/Profiler”归入“性能优化/稳定性/调试定位”。
 - “Android SDK/Framework/系统机制”包含 SDK、Framework、系统源码、四大组件、Binder、UI 事件与绘制等表述。
 - “跨端/多端”包含 React Native、Flutter、KMP、同时覆盖 iOS/Android，以及明确的多平台 SDK。
+- “严格原生多端”单独统计：只有岗位标题或 JD 明确把 Android 与 iOS，或 Android/iOS/鸿蒙，列为需要共同负责的平台时才计入；仅出现 RN、Flutter、KMP 或泛“跨平台”不计入严格口径。
 - “AI”只有在 JD 明确出现 AI Coding、Agent、LLM、端侧 AI、AIGC、AI 工程或大模型应用时才计数。
 - 主题先按规则词典标记，再复核容易误判的 Native、跨端、AI 和纯逆向场景。
 
